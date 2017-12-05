@@ -31,7 +31,7 @@ The above workflow can be described as the following `JSON`:
   ],
 
   // Define the flow as a DAG of steps. The dependencies of a step are inferred 
-  // by examining the input this step operates on.
+  // by examining the input a step operates on.
   steps: [
     
     // Step#1: Transform SHP into RDF  
