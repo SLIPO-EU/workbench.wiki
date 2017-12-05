@@ -1,0 +1,45 @@
+digraph workflow {
+  rankdir="LR";
+  
+  node [fontsize=10]    
+
+  subgraph input {
+      node [shape=note,fixedsize=true,width=1,fillcolor=lightblue,style=filled];
+      shp_1 [label="shp#1"];
+      shp_2 [label="shp#2"];
+  }
+
+  subgraph executions {
+      node [style=filled,shape=oval,fixedsize=true,width=1];
+      triplegeo_1 [label="triplegeo#1"];
+      triplegeo_2 [label="triplegeo#2"];
+      limes_1 [label="limes#1"];
+      fagi_1 [label="fagi#1"]
+  } 
+  
+  subgraph results {
+      node [shape=note,fixedsize=true,width=1,fillcolor=white,style=filled];
+      rdf_1 [label="rdf#1"];
+      rdf_2 [label="rdf#2"];
+      rdf_links_12 [label="rdf#links-12"];
+      rdf_fused_12 [label="rdf#12",fillcolor=orange];
+  }
+
+
+  shp_1 -> triplegeo_1;
+  shp_2 -> triplegeo_2;
+  
+  triplegeo_1 -> rdf_1;
+  triplegeo_2 -> rdf_2;
+
+  rdf_1 -> limes_1;
+  rdf_2 -> limes_1;
+
+  limes_1 -> rdf_links_12;
+  
+  rdf_1 -> fagi_1;
+  rdf_2 -> fagi_1;
+  rdf_links_12 -> fagi_1;
+  fagi_1 -> rdf_fused_12;
+
+}
