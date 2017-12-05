@@ -8,11 +8,11 @@ A user designs a workflow interacting with a graphical UI. This workflow must be
 
 ### An example: A simple interlinking/fusion workflow ###
 
-In this example, we have a pair of `SHP` (ESRI shapfile) files, transformed to `RDF` using `triplegeo`, interlinked using `limes`, and finally fused into a single `RDF` output. An oval node denotes a tool invocation, while a rectangle node denotes a file resource; input resources (identifiable and accessible via a resource catalogue) are colored in lightblue, output resources in orange.  
+In this example, we have a pair of `SHP` (ESRI shapfile) files, transformed to `RDF` using `triplegeo`, interlinked using `limes`, and finally fused into a single `RDF` output. An oval node denotes a tool invocation, while a rectangle node denotes a file resource; input resources (identifiable and accessible via a resource catalogue) are colored in lightblue, output resources in orange. 
+
+The example is represented as a [DOT graph](describe-workflow/workflow-1.dot), and can be visualized as: 
 
 ![workflow-1](describe-workflow/workflow-1.png)
-
-[workflow-1 - DOT graph](describe-workflow/workflow-1.dot)
 
 The above workflow can be described as the following `JSON`:
 
